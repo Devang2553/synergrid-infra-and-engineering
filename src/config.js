@@ -9,7 +9,7 @@
       "98765 43210", "+91 98765 43210", "919876543210".
       While it is empty the WhatsApp button stays hidden and the contact
       page shows "To be added before launch". */
-export const MOBILE_NUMBER = "9725009355";
+export const MOBILE_NUMBER = "97250 09345";
 
 /* 1b. Second phone number, shown after the main one (call link only).
        Leave it empty to show just the main number. */
